@@ -3,6 +3,9 @@
 
 # Development tools
 node_modules/
+dist/
+.playwright-cli/
+*.tsbuildinfo
 .wrangler/
 *.local
 
