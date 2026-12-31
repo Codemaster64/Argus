@@ -1,5 +1,0 @@
-{
-  "name": "Argus",
-  "description": "Fast, modern, information-rich Task Manager web workbench featuring live process inspection, per-core P/E performance graphs, port & connection filtering, SMART disk health, and historical resource playback.",
-  "requestFramePermissions": []
-}
